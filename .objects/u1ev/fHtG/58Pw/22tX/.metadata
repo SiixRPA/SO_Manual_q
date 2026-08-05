@@ -1,0 +1,14 @@
+﻿{
+  "Name": "TextField Amount",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "22tXvhVYaUOpAu7Vp-3weg",
+  "Reference": "vTSq2qJjfU6biqOSHvkdVQ/22tXvhVYaUOpAu7Vp-3weg",
+  "ParentRef": "vTSq2qJjfU6biqOSHvkdVQ/58PwBm2qOUGx77rBtP2nVg",
+  "Created": "2026-06-24T09:11:17.4592843Z",
+  "Updated": "2026-06-24T09:11:17.4592843Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

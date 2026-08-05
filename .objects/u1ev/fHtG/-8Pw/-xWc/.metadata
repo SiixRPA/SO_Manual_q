@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CTextField Distribution…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "-xWcdcaMbUmHU06wnn267g",
+  "Reference": "vTSq2qJjfU6biqOSHvkdVQ/-xWcdcaMbUmHU06wnn267g",
+  "ParentRef": "vTSq2qJjfU6biqOSHvkdVQ/-8PwZ6WUpkuIHkBoP0cKKw",
+  "Created": "2026-06-24T03:19:51.1306134Z",
+  "Updated": "2026-06-24T03:19:51.1306134Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

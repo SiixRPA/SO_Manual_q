@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Button Multiple Selecti…",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "bmNvGlEcqUu3MwDFoqblEA",
+  "Reference": "vTSq2qJjfU6biqOSHvkdVQ/bmNvGlEcqUu3MwDFoqblEA",
+  "ParentRef": "vTSq2qJjfU6biqOSHvkdVQ/QqwtNkt7Ck-gmLs7Et8Tww",
+  "Created": "2026-06-26T08:45:25.127452Z",
+  "Updated": "2026-06-26T08:45:25.127452Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

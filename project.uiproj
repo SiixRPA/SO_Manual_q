@@ -1,0 +1,6 @@
+{
+  "Name": "Sales Order_SO",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

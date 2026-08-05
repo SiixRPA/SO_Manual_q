@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CTextField Plnt",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "ZE186zM-aU6MzcZ70QUOoA",
+  "Reference": "vTSq2qJjfU6biqOSHvkdVQ/ZE186zM-aU6MzcZ70QUOoA",
+  "ParentRef": "vTSq2qJjfU6biqOSHvkdVQ/58PwBm2qOUGx77rBtP2nVg",
+  "Created": "2026-06-24T08:26:06.0068869Z",
+  "Updated": "2026-06-24T08:26:06.0068869Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

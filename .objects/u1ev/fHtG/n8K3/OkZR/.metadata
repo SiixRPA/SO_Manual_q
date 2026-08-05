@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Button Save (Ctrl+S)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "OkZR8oxEb0irgGRd4Wmt3A",
+  "Reference": "vTSq2qJjfU6biqOSHvkdVQ/OkZR8oxEb0irgGRd4Wmt3A",
+  "ParentRef": "vTSq2qJjfU6biqOSHvkdVQ/n8K3kMVl3EqjxLyd-CksMQ",
+  "Created": "2026-06-24T10:20:59.4778128Z",
+  "Updated": "2026-06-24T10:20:59.4778128Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="T5ehhbyKzkCoiwuSsKs9vA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="292, 355, 20, 20" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='tbar[0]/btn[8]' /&gt;" Guid="81638e04-7850-41e3-9bb5-8e79c57a41b2" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' sapTransaction='ZA3SD001' sapWindowName='wnd[1]' title='Multiple Selection for Sales Document' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="e2303351dc39f6ea14b9f511b1fe2820.jpg" xmlns="">0yvVsbe8GmEyfdp2LdbErog</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

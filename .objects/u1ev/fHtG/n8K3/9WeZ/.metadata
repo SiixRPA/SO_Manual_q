@@ -1,0 +1,13 @@
+﻿{
+  "Name": "saplogon.exe Create Sta…",
+  "Type": "Element",
+  "Id": "9WeZoY7ipEunKFMq0YuZuw",
+  "Reference": "vTSq2qJjfU6biqOSHvkdVQ/9WeZoY7ipEunKFMq0YuZuw",
+  "ParentRef": "vTSq2qJjfU6biqOSHvkdVQ/n8K3kMVl3EqjxLyd-CksMQ",
+  "Created": "2026-06-24T10:17:46.8915805Z",
+  "Updated": "2026-06-24T10:17:46.8915805Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

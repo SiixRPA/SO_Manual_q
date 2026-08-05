@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CTextField Sold-to Party",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "z5gmHJO3EUCsR_dOA_T9mw",
+  "Reference": "vTSq2qJjfU6biqOSHvkdVQ/z5gmHJO3EUCsR_dOA_T9mw",
+  "ParentRef": "vTSq2qJjfU6biqOSHvkdVQ/58PwBm2qOUGx77rBtP2nVg",
+  "Created": "2026-06-24T03:33:37.7869285Z",
+  "Updated": "2026-06-24T03:33:37.7869285Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

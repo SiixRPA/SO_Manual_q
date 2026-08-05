@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CTextField Customer Ref…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "4-LDCJGEK0WkHiVPC_d76w",
+  "Reference": "vTSq2qJjfU6biqOSHvkdVQ/4-LDCJGEK0WkHiVPC_d76w",
+  "ParentRef": "vTSq2qJjfU6biqOSHvkdVQ/58PwBm2qOUGx77rBtP2nVg",
+  "Created": "2026-06-24T06:27:30.9591334Z",
+  "Updated": "2026-06-24T06:27:30.9591334Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
